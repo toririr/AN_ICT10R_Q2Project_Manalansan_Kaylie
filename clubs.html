@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Club Options</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+            background-color: #f8bfd0;
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            background-color: #e36191;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        nav .brand {
+            color: white;
+            font-weight: bold;
+            font-size: 1.7rem;
+            text-decoration: none;
+        }
+        nav .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+        nav .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px 25px;
+            border-radius: 12px;
+            background-color: #fedde7;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border: none;
+        }
+        section h2 {
+            text-align: center;
+            color: #e36191;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        select {
+            width: 100%;
+            padding: 12px 10px;
+            font-size: 1rem;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+        select:focus {
+            border-color: #e36191;
+            outline: none;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background-color: #e36191;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #ca4b79;
+        }
+
+        #info {
+            margin-top: 15px;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: white;
+            border: 1px solid #ccc;
+            font-size: 1.1rem;
+            min-height: 1px;
+            display: none;           
+            white-space: pre-wrap;   
+            word-wrap: break-word; 
+            overflow-x: hidden;     
+        }
+
+        footer {
+            text-align: center;
+            margin: 50px 0 20px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <span class="brand">♛ Princess Charm School ♛</span>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="gwa.html">Grade Calculator</a>
+        <a href="clubs.html">Clubs</a>
+    </div>
+</nav>
+
+<section>
+    <h2>Clubs₊˚⊹♡</h2>
+
+    <label for="club">Select a club:</label>
+    <select id="club">
+        <option value="choose">-- Choose a Club --</option>
+        <option value="club1">Royal Debate Society</option>
+        <option value="club2">Enchanted Arts Club</option>
+        <option value="club3">Crown Readers Circle</option>
+        <option value="club4">Golden Steps Dance Crew</option>
+    </select>
+
+    <button py-click="information">Show Club Information</button>
+
+    <div id="info">
+        <pre id="clubinfo"></pre>
+    </div>
+</section>
+
+<footer>
+<p>123 Princess Lane, Charm City | info@princesscharmschool.edu | (02) 8123-4567<br>
+© 2026 Princess Charm School. All Rights Reserved.</p>
+</footer>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>
+
